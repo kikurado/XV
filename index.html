@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Invitación a los XV años de Lesly Naomi Vargas Duque, sábado 22 de agosto de 2026."
+    />
+    <meta name="theme-color" content="#3b0806" />
+    <title>Lesly Naomi | Mis XV años</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <audio
+        id="invitation-audio"
+        class="music-audio"
+        src="./audio/lesly-song.mp3"
+        autoplay
+        preload="auto"
+        loop
+      ></audio>
+
+      <div
+        id="music-gate"
+        class="music-gate"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="music-gate-title"
+      >
+        <div class="music-gate-card">
+          <span class="music-gate-xv" aria-hidden="true">XV</span>
+          <p>Mis XV años</p>
+          <h2 id="music-gate-title">Lesly Naomi</h2>
+          <button id="open-with-music" type="button">
+            <span aria-hidden="true">▶</span>
+            Abrir invitación con música
+          </button>
+        </div>
+      </div>
+
+      <button
+        class="music-fab"
+        type="button"
+        data-music-toggle
+        aria-label="Escuchar canción"
+        aria-pressed="false"
+      >
+        <span aria-hidden="true">▶</span>
+      </button>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-photo"
+          src="./photos/lesly-hero.jpeg"
+          alt="Lesly junto a un caballo"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <img
+          class="floral-corner floral-corner-hero"
+          src="./decor/floral-corner.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="hero-flourish hero-flourish-left" aria-hidden="true">❧</div>
+        <div class="hero-flourish hero-flourish-right" aria-hidden="true">❧</div>
+
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">Mis XV años</p>
+          <h1 id="hero-title">
+            <span>Lesly Naomi</span>
+            <span>Vargas Duque</span>
+          </h1>
+          <div class="gold-divider" aria-hidden="true">
+            <span></span><b>✦</b><span></span>
+          </div>
+          <p class="hero-date">22 · Agosto · 2026</p>
+          <button
+            class="song-cta"
+            type="button"
+            data-music-toggle
+            aria-pressed="false"
+          >
+            <span class="play-disc" aria-hidden="true">▶</span>
+            <span class="song-cta-label">Presiona el botón para escuchar mi canción</span>
+          </button>
+          <a class="scroll-cue" href="#invitacion" aria-label="Continuar a la invitación">
+            <span>Descubre mi invitación</span>
+            <b aria-hidden="true">⌄</b>
+          </a>
+        </div>
+      </section>
+
+      <section class="invitation-section section-pad" id="invitacion">
+        <div class="paper-glow" aria-hidden="true"></div>
+        <img
+          class="floral-corner floral-corner-invite"
+          src="./decor/floral-corner.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="content-narrow" data-reveal>
+          <p class="script-kicker">Con mucha alegría</p>
+          <h2>Te invito a celebrar conmigo</h2>
+          <p class="western-phrase">
+            Ponte tus botas y tu sombrero y ven a celebrar este día tan especial conmigo.
+          </p>
+
+          <div class="xv-emblem" aria-label="Mis quince años">
+            <span class="xv-word">Mis</span>
+            <strong>XV</strong>
+            <span class="xv-word xv-years">Años</span>
+          </div>
+
+          <div class="parents-card">
+            <p>Con el amor y la bendición de mis papás</p>
+            <h3>Erika Margarita Duque Pinales</h3>
+            <span>&amp;</span>
+            <h3>Juan Manuel Vargas</h3>
+          </div>
+        </div>
+      </section>
+
+      <section class="portrait-story section-pad">
+        <div class="portrait-halo" data-reveal>
+          <div class="portrait-frame">
+            <img src="./photos/lesly-horse-1.jpeg" alt="Lesly abrazando a su caballo" />
+          </div>
+        </div>
+        <div class="story-copy" data-reveal>
+          <p class="script-kicker">Un sueño, una nueva etapa</p>
+          <h2>Una noche para recordar</h2>
+          <p>
+            Hay momentos en la vida que se imaginan, se sueñan y se esperan con ilusión.
+            Quiero compartir contigo el comienzo de esta etapa tan especial.
+          </p>
+        </div>
+      </section>
+
+      <section class="countdown-section section-pad" aria-labelledby="countdown-title">
+        <div class="content-wide" data-reveal>
+          <p class="script-kicker">La celebración comienza en</p>
+          <h2 id="countdown-title">Falta muy poco</h2>
+          <div class="countdown-grid" aria-live="polite">
+            <div class="countdown-item"><strong data-countdown="days">00</strong><span>Días</span></div>
+            <div class="countdown-item"><strong data-countdown="hours">00</strong><span>Horas</span></div>
+            <div class="countdown-item"><strong data-countdown="minutes">00</strong><span>Minutos</span></div>
+            <div class="countdown-item"><strong data-countdown="seconds">00</strong><span>Segundos</span></div>
+          </div>
+          <div class="date-lockup">
+            <span>Sábado</span>
+            <strong>22</strong>
+            <span>Agosto · 2026</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="venue-section section-pad" aria-labelledby="venue-title">
+        <img
+          class="venue-horseshoe"
+          src="./decor/horseshoe.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="venue-layout">
+          <div class="venue-photo-stack" data-reveal>
+            <div class="venue-photo venue-photo-main">
+              <img src="./photos/lesly-horse-3.jpeg" alt="Lesly con un caballo café" />
+            </div>
+            <div class="venue-photo venue-photo-small">
+              <img src="./photos/lesly-horse-2.jpeg" alt="Lesly caminando junto a su caballo" />
+            </div>
+          </div>
+
+          <div class="venue-copy" data-reveal>
+            <p class="script-kicker">Lugar de la celebración</p>
+            <h2 id="venue-title">Quinta Karen</h2>
+            <div class="venue-time">7:00 <small>PM</small></div>
+            <p class="venue-address">Colón 822<br />Santa Catarina</p>
+            <a
+              class="gold-button"
+              href="https://maps.app.goo.gl/KSeCygtYEitnGKnA6?g_st=aw"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span aria-hidden="true">⌖</span>
+              Ver ubicación
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="program-section section-pad" aria-labelledby="program-title">
+        <div class="program-shell" data-reveal>
+          <p class="script-kicker">Nuestro programa</p>
+          <h2 id="program-title">Una noche inolvidable</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <time datetime="2026-08-22T19:00:00-06:00">7:00 PM</time>
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div><h3>Recepción</h3><p>Bienvenida en Quinta Karen</p></div>
+            </article>
+            <article class="timeline-item">
+              <time>Después</time>
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div><h3>Cena y brindis</h3><p>Compartiremos la mesa y nuestros mejores deseos</p></div>
+            </article>
+            <article class="timeline-item">
+              <time>Más tarde</time>
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div><h3>Vals y baile</h3><p>Botas listas para celebrar toda la noche</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-section section-pad">
+        <div class="details-grid details-grid-single">
+          <article class="detail-card" data-reveal>
+            <span class="detail-icon" aria-hidden="true">♛</span>
+            <p class="script-kicker">Código de vestimenta</p>
+            <h2>Formal vaquero</h2>
+            <p>El rojo está reservado para la quinceañera.</p>
+            <div class="avoid-color"><span aria-hidden="true"></span>Evitar el color rojo</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="finale-section section-pad" aria-labelledby="finale-title">
+        <img
+          class="floral-corner floral-corner-finale"
+          src="./decor/floral-corner.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="finale-grid">
+          <div class="finale-copy" data-reveal>
+            <p class="script-kicker">Será un gran honor</p>
+            <h2 id="finale-title">Compartir contigo esta bella celebración</h2>
+            <p>
+              Guarda la fecha, ponte tus botas y tu sombrero. Tu compañía hará
+              que esta noche sea todavía más especial.
+            </p>
+          </div>
+          <div class="finale-photo" data-reveal>
+            <img src="./photos/lesly-hero.jpeg" alt="Lesly posando junto a un caballo" />
+            <span aria-hidden="true">XV</span>
+          </div>
+        </div>
+        <footer>
+          <p>Lesly Naomi Vargas Duque</p>
+          <span>22 · 08 · 2026</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
